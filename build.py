@@ -27,7 +27,7 @@ page("index.html","Shanzia Shabnom Mithun — Technical writer and ML engineer",
 <section class="hero"><h1 class="name">Shanzia Shabnom Mithun</h1><div class="subs"><p class="sub">Technical writer · ML engineer &amp; developer</p><p class="sub">Dhaka, Bangladesh</p></div>
 <p class="lead">I write software documentation and technical content as an ML engineer: I understand your system first, learn your perspective, and prepare it for your target audience.</p>
 <p><a class="btn" href="about.html#contact">Get in touch</a><a class="btn alt" href="documentation/">Read the samples</a></p></section>
-<section class="proof" aria-label="Proof points"><div><strong>7</strong><span>writing samples</span></div><div><strong>4+ years</strong><span>editorial writing</span></div><div><strong>1,500+</strong><span>articles delivered</span></div></section>
+<section class="proof" aria-label="Proof points"><div><strong>8</strong><span>writing samples</span></div><div><strong>4+ years</strong><span>editorial writing</span></div><div><strong>1,500+</strong><span>articles delivered</span></div></section>
 <section><p class="ghost" aria-hidden="true">Docs</p><h2>Featured documentation</h2><div class="grid">{srs}{api}</div><p><a href="documentation/">All documentation samples →</a></p></section>
 <section><p class="ghost" aria-hidden="true">Published</p><h2>Where my writing has run</h2><div class="grid">
 <article class="card"><p class="meta">Magazine · 4+ years, ongoing</p><h3>Muktoakash</h3><p>Assistant Research Editor at the oldest real estate magazine in Bangladesh. I research topics, history, and unique buildings and projects.</p></article>
@@ -45,9 +45,12 @@ ins=doc("Tutorial","Python, LLMs","Return Structured Data From LLMs With Instruc
 nui=doc("Tutorial","Python","Nuitka: Compile Python Into a Standalone Executable","Shows tutorial structure for a developer audience: learning outcomes up front, compiling versus bundling, standalone and onefile modes, and trade-offs stated next to the benefits.","Draft of a published Real Python tutorial","https://gist.github.com/shabnomm/3aab9a7139ae540d4d86e96f7462c040",extra="""<p class="exc">Published version</p><p><a href="https://realpython.com/nuitka/">realpython.com/nuitka</a></p>""")
 srs_d=srs.replace("</p><a href","</p><p class=\"exc\">Excerpt: FR-5</p><pre><code>The system shall allocate green time in proportion to lane\ndensity, after giving each lane the minimum green and capping\neach lane at the maximum green.\nAcceptance: densities 20, 10, 5, 5 produce greens of\n40, 25, 17.5 and 17.5 s.</code></pre><a href",1)
 api_d=api.replace("</p><a href","</p><p class=\"exc\">Excerpt: error format</p><pre><code>{\"error\": {\"type\": \"invalid_request\",\n  \"code\": \"missing_parameter\",\n  \"message\": \"The product_id parameter is required.\",\n  \"param\": \"product_id\", \"request_id\": \"req_6b2f9d\"}}</code></pre><a href",1)
+rag=doc("Engineering doc set","RAG, AI","RAG Failure Diagnosis","Shows a complete six-part documentation set for one system: business requirements, system architecture, API and data, testing and validation, operations runbook and handover, plus a case study. Measured results are reported next to the failures that remain.",IND,"https://github.com/shabnomm/rag-diagnosis",extra="""<p class="exc">Excerpt: measured result</p><pre><code>Questions passed (n=120): 54.2% -> 96.7%
+v2 still fails 4 of 120, listed in
+Testing and validation.</code></pre>""").replace("(GitHub Gist)","(GitHub repository)")
 page("documentation/index.html","Documentation Lab — Shanzia Shabnom Mithun","Software documentation samples: SRS, PRD and API reference.",f'''
 <h1>Documentation Lab</h1><p class="lead">Each sample is labelled by origin. Fictional work is never presented as a client engagement.</p>
-<div class="grid">{srs_d}{tdd}{api_d}{ug}{prd}{ins}{nui}</div>
+<div class="grid">{srs_d}{tdd}{api_d}{rag}{ug}{prd}{ins}{nui}</div>
 ''')
 
 def ta(t,u,p): return f"""<article class="case"><p class="meta">Towards AI · Technical article</p><h2>{t}</h2><p>{p}</p><p><a href="{u}">Read the article →</a></p></article>"""
